@@ -1,5 +1,5 @@
 Rails.application.routes.draw do
   devise_for :users
-
-  root "home#index"
+  resources :posts, only: [ :new, :create, :index ]
+  root "posts#index"
 end
