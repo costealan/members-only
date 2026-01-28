@@ -1,5 +1,8 @@
 <h1>Posts index page</h1>
 
+<%if user_signed_in? %>
+    <%= link_to "New post" , new_post_path%>
+<%end%>
 <% @posts.each do |post|%>
     <article class="post_wrapper">
         <h3><%= post.title%></h3>
