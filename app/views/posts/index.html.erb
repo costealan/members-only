@@ -1,8 +1,14 @@
 <h1>Posts index page</h1>
 
 <% @posts.each do |post|%>
-    <article>
+    <article class="post_wrapper">
         <h3><%= post.title%></h3>
         <p><%= post.content%></p>
+        <% if user_signed_in? %>
+            <div class="secret">
+            <p>Made by:</p>
+            <p><%= post.user.username %></p>
+            </div>
+        <%end%>
     </article>
 <%end%>
