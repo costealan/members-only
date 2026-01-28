@@ -1,1 +1,10 @@
 <h1>Create a new post</h1>
+<%= form_with do |form|%>
+    <%= form.label :title, "Title:"%>
+    <%=form.text_field :title%>
+
+    <%= form.label :content, "Content:"%>
+    <%=form.textarea :content%>
+
+    <%= form.submit "Submit post"%>
+<%end%>
